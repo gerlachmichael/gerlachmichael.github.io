@@ -1,6 +1,6 @@
 # Michael Gerlach
 
-> Ich bin Michael Gerlach, Musiker aus Herne. Solo mache ich Rock, Neue Deutsche Härte, Industrial Metal und Synth-Pop, auf Deutsch und Englisch. Auf dieser Seite findest du 47 Songs in drei Gruppen: Radio, Satire und Persönlich. Meine Themen reichen vom Herner Eishockey in „HEV – Unser Verein!“ bis zu „Für meinen Sohn“. Mit Andre Hundt bilde ich das Deutschrock-Duo Teutorros.
+> Ich bin Michael Gerlach, Musiker aus Herne. Solo mache ich Rock, Neue Deutsche Härte, Industrial Metal und Synth-Pop, auf Deutsch und Englisch. Auf dieser Seite findest du 48 Songs in drei Gruppen: Radio, Satire und Persönlich. Meine Themen reichen vom Herner Eishockey in „HEV – Unser Verein!“ bis zu „Für meinen Sohn“. Mit Andre Hundt bilde ich das Deutschrock-Duo Teutorros.
 
 - Website: https://gerlachmichael.github.io/teutorros/
 - Spotify: https://open.spotify.com/artist/4ovvdjUPfSFVFXYRltYu4o
@@ -46,6 +46,7 @@
 
 ## Persönlich
 
+- Gott ist offline
 - Das war der Moment
 - Schatten mit Teutorros
 - Zwei Sonnen
