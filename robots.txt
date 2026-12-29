@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gerlachmichael.github.io/teutorros/sitemap.xml
+Sitemap: https://gerlachmichael.github.io/sitemap.xml
